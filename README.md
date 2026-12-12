@@ -150,7 +150,3 @@ Duplicate files (340f0aa513ba89050fa47081ff8dd24354fb9ce31339b0b3535d0f4fd70a641
 
 ```
 
-EOF
-
-git add README.md \&\& git commit -m "Fix README formatting" \&\& git push origin main
-
