@@ -44,3 +44,18 @@ Hashing every file on a drive is slow, so `DupFinder` uses a two-stage pipeline 
 ```text
 Duplicate files (340f0aa513ba89050fa47081ff8dd24354fb9ce31339b0b3535d0f4fd70a6416): [./test_dir/b.txt, ./test_dir/a.txt]
 ```
+## Running with Docker (No Local Java Required)
+
+If you do not have Java 17+ installed locally, you can build and run `DupFinder` inside a lightweight Docker container.
+
+1. **Build the Docker image:**
+
+   ```bash
+   docker build -t dupfinder .
+   ```
+
+2. **Run against a directory (mounted read-only for safety):**
+
+   ```bash
+   docker run --rm -v /path/to/target_folder:/scan:ro dupfinder /scan
+   ```
