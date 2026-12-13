@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+README.md
 
 # DupFinder
 
